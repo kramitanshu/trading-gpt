@@ -1,0 +1,15 @@
+# Fyers symbol format. One per line; '#' starts a comment.
+# Indices
+NSE:NIFTY50-INDEX
+NSE:NIFTYBANK-INDEX
+# Liquid large caps (edit to your universe, e.g. the current Nifty 50 list)
+NSE:RELIANCE-EQ
+NSE:HDFCBANK-EQ
+NSE:ICICIBANK-EQ
+NSE:INFY-EQ
+NSE:TCS-EQ
+NSE:SBIN-EQ
+NSE:BHARTIARTL-EQ
+NSE:ITC-EQ
+NSE:LT-EQ
+NSE:AXISBANK-EQ

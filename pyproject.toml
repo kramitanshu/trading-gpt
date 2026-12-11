@@ -1,0 +1,29 @@
+[project]
+name = "tgpt"
+version = "0.1.0"
+description = "Trading GPT: data tools (Fyers history downloader, open trading-book finder)"
+requires-python = ">=3.10"
+# fyers-apiv3 is installed separately (see requirements-fyers.txt): it pins aiohttp==3.9.3,
+# which has no Windows wheel for Python 3.13 and fails without C++ build tools.
+dependencies = [
+    "pandas>=2.0",
+    "pyarrow>=14",
+    "requests>=2.31",
+    "pypdf>=4.0",
+    "trafilatura>=1.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+model = ["torch>=2.2"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

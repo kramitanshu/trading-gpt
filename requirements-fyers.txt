@@ -1,0 +1,10 @@
+# Runtime dependencies of fyers-apiv3, with versions that have ready-made wheels for Python 3.13.
+# Install these first, then install fyers-apiv3 itself with --no-deps:
+#   pip install -r requirements-fyers.txt
+#   pip install --no-deps fyers-apiv3
+aiohttp>=3.10
+aws_lambda_powertools==1.25.5
+websocket-client>=1.6.1
+requests>=2.31
+setuptools<81    # the SDK's websocket modules use pkg_resources, removed in setuptools 81
+protobuf>=4
